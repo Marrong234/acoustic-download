@@ -13,7 +13,7 @@ Acoustic is a local-first audio processing application for Windows, designed to 
 
 **[Visit Acoustic — Download & Getting Started](https://marrong234.github.io/acoustic-download/)**
 
-[Latest release](https://github.com/Marrong234/acoustic-download/releases/latest) · [All releases](https://github.com/Marrong234/acoustic-download/releases)
+[Latest release](https://github.com/Marrong234/acoustic-download/releases/tag/v0.2.2) · [All releases](https://github.com/Marrong234/acoustic-download/releases)
 
 ## Features
 
@@ -24,35 +24,23 @@ Acoustic is a local-first audio processing application for Windows, designed to 
 
 ## Installation
 
-Acoustic is currently available as a portable beta for Windows (64-bit).
+1. Download the [Windows x64 installer](https://github.com/Marrong234/acoustic-download/releases/download/v0.2.2/Acoustic-v0.2.2-windows-x64-setup.exe) and run it.
+2. Keep FFmpeg selected to convert audio and export MP4 after installation.
+3. Open Acoustic from the Start menu. Follow the VB-CABLE guide in Acoustic Settings to enable Live Mode.
 
-1. Visit the [official website](https://marrong234.github.io/acoustic-download/) or the [latest release](https://github.com/Marrong234/acoustic-download/releases/latest).
-2. Download the Windows x64 ZIP package.
-3. Extract the entire ZIP file to a folder of your choice.
-4. Open `Acoustic.exe` from the extracted folder.
+The [portable ZIP](https://github.com/Marrong234/acoustic-download/releases/download/v0.2.2/Acoustic-v0.2.2-windows-x64.zip) is also available. Extract the entire folder before opening Acoustic. If you use the ZIP or skip FFmpeg in Setup, install a Windows FFmpeg build with libx264 and add its bin folder to PATH.
 
-No separate Acoustic installer is required. Keep the extracted files together.
-
-### Optional dependencies
-
-| Feature | Requirement |
-| --- | --- |
-| File conversion and MP4 export | [FFmpeg](https://ffmpeg.org/download.html#build-windows) |
-| Live Mode | [VB-CABLE](https://vb-audio.com/Cable/) |
-
-For FFmpeg, install a Windows build with libx264 support and add its `bin` folder to your system PATH.
-
-For Live Mode, install VB-CABLE and follow the configuration steps in Acoustic Settings.
+The optional FFmpeg component is distributed under GPLv3 or later. [FFmpeg source and build scripts](https://github.com/Reubencfernandes/Open-Video-Craft/releases/download/v1.0.5/Open-Video-Craft-1.0.5-Windows-FFmpeg-Build-Sources.tar.gz) and [dependency sources](https://github.com/Reubencfernandes/Open-Video-Craft/releases/download/v1.0.5/Open-Video-Craft-1.0.5-Windows-FFmpeg-Dependency-Sources.tar) are available separately.
 
 ### Windows security notice
 
 The current beta is unsigned. Windows may display an unknown publisher warning or block the application under its security policies.
 
-Download only from the official website or this repository, and verify the ZIP against the SHA-256 checksum provided with the release. If Windows blocks execution, do not disable security protections to run Acoustic.
+Download only from the official website or this repository, and verify the download against the SHA-256 checksum provided with the release. If Windows blocks execution, do not disable security protections to run Acoustic.
 
 ## Updates
 
-New versions and release notes will be available on the [Releases page](https://github.com/Marrong234/acoustic-download/releases). To update the portable application, download and extract the newer release.
+New versions and release notes will be available on the [Releases page](https://github.com/Marrong234/acoustic-download/releases). To update an installed copy, run the newer installer. For the portable copy, extract the newer ZIP.
 
 ## About this repository
 
