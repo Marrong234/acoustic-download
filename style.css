@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#60e6c1;--line:#24383c}
+body{margin:0;background:#0a131a;color:#f6fafb;font:16px/1.6 system-ui,sans-serif}
+.wrap{width:min(1100px,90%);margin:auto}
+header,.features,.hero{border-bottom:1px solid var(--line)}
+nav,.links,.brand,.foot{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,3vw,36px)}
+nav,.foot{min-height:78px;font-size:14px}
+.brand{gap:10px;font-size:20px;font-weight:600}
+a{color:inherit;text-decoration:none}
+a:hover,em,small,.tile svg,.guide a{color:var(--mint)}
+.hero{display:grid;grid-template-columns:54% 46%;align-items:center;padding:6% 0;position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0 -4%;background:url(waves.svg) right center/65% auto no-repeat;z-index:-1}
+.art{grid-area:1/2;text-align:center}
+.art img{width:88%;height:auto;display:block;margin:auto;mask-image:radial-gradient(ellipse,#000 76%,transparent 98%)}
+small{font:600 12px monospace;text-transform:uppercase;letter-spacing:.16em}
+h1{font-size:clamp(40px,5.65vw,72px);line-height:1.06;letter-spacing:-.055em;margin:18px 0}
+em{font-style:normal}
+p,.note,.foot,.links{color:#abc1c5}
+.copy p{max-width:420px;font-size:18px;margin:20px 0 30px}
+.download{display:inline-block;background:var(--mint);color:#071916;font-weight:700;padding:15px 25px;border-radius:9px}
+.download:hover{background:#a1ffe5;color:#071916}
+.note{font-size:13px;margin-top:13px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:48px 0}
+.tile svg{width:32px}
+h3{margin:12px 0 6px;font-size:21px}
+.tile p{margin:0}
+.guide{padding:56px 0;max-width:760px}
+h2{font-size:34px;margin:0;letter-spacing:-.04em}
+strong,code{color:white}
+.secondary{display:inline-block;margin:10px 24px 0 0}
+.guide a:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line)}
+@media(max-width:760px){
+nav{font-size:12px;min-height:62px;gap:6px}
+.brand{font-size:16px;gap:4px}
+.brand img{width:25px}
+.hero,.features{display:block;padding:32px 0}
+.hero{text-align:center}
+.hero:before{background-position:center 6%;background-size:100% auto}
+.art img{width:min(60vw,280px)}
+.copy p{font-size:16px;margin:16px auto 24px}
+.tile+.tile{margin-top:30px}
+.note{font-size:12px}
+}

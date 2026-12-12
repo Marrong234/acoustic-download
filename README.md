@@ -1,13 +1,11 @@
-# Acoustic
+<p align="center"><a href="https://marrong234.github.io/acoustic-download/"><img src="./acoustic-logo.webp" width="240" alt="Acoustic"></a></p>
+<h1 align="center">Your audio. Your computer.</h1>
 
-**Experience sound differently.**  
-*Your audio. Your computer.*
-
-[![Release](https://img.shields.io/github/v/release/Marrong234/acoustic-download?include_prereleases&label=release&color=2563eb)](https://github.com/Marrong234/acoustic-download/releases)
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078d4)
-![Price](https://img.shields.io/badge/price-Free-22863a)
-[![Downloads](https://img.shields.io/github/downloads/Marrong234/acoustic-download/total?color=8754bd)](https://github.com/Marrong234/acoustic-download/releases)
-[![Stars](https://img.shields.io/github/stars/Marrong234/acoustic-download?style=flat&color=bc891c)](https://github.com/Marrong234/acoustic-download/stargazers)
+[![Release](https://img.shields.io/github/v/release/Marrong234/acoustic-download?include_prereleases&label=release&color=60E6C1&labelColor=101E24)](https://github.com/Marrong234/acoustic-download/releases)
+![Platform](https://img.shields.io/badge/platform-Windows%20x64-60E6C1?labelColor=101E24)
+![Price](https://img.shields.io/badge/price-Free-60E6C1?labelColor=101E24)
+[![Downloads](https://img.shields.io/github/downloads/Marrong234/acoustic-download/total?color=60E6C1&labelColor=101E24)](https://github.com/Marrong234/acoustic-download/releases)
+[![Stars](https://img.shields.io/github/stars/Marrong234/acoustic-download?style=flat&color=60E6C1&labelColor=101E24)](https://github.com/Marrong234/acoustic-download/stargazers)
 
 Acoustic is a local-first audio processing application for Windows, designed to let you experience spatial audio effects while keeping your audio on your own computer.
 
@@ -64,8 +62,9 @@ This is the official public distribution repository for Acoustic. It hosts downl
 
 Acoustic is an independently developed project. If you enjoy using Acoustic, consider giving this repository a star. Your support helps the project grow!
 
-[![Star on GitHub](https://img.shields.io/badge/Star%20on-GitHub-181717?logo=github&style=for-the-badge)](https://github.com/Marrong234/acoustic-download)
+[![Star on GitHub](https://img.shields.io/badge/Star%20on-GitHub-127965?logo=github&style=for-the-badge)](https://github.com/Marrong234/acoustic-download)
 
 ---
 
 **Acoustic — Your audio. Your computer.**
+
