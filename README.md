@@ -3,6 +3,12 @@
 **Experience sound differently.**  
 *Your audio. Your computer.*
 
+[![Release](https://img.shields.io/github/v/release/Marrong234/acoustic-download?include_prereleases&label=release&color=2563eb)](https://github.com/Marrong234/acoustic-download/releases)
+![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078d4)
+![Price](https://img.shields.io/badge/price-Free-22863a)
+[![Downloads](https://img.shields.io/github/downloads/Marrong234/acoustic-download/total?color=8754bd)](https://github.com/Marrong234/acoustic-download/releases)
+[![Stars](https://img.shields.io/github/stars/Marrong234/acoustic-download?style=flat&color=bc891c)](https://github.com/Marrong234/acoustic-download/stargazers)
+
 Acoustic is a local-first audio processing application for Windows, designed to let you experience spatial audio effects while keeping your audio on your own computer.
 
 ## Official website
@@ -53,6 +59,12 @@ New versions and release notes will be available on the [Releases page](https://
 ## About this repository
 
 This is the official public distribution repository for Acoustic. It hosts downloadable builds, release notes, and the official website. The application source code is not included.
+
+## Support Acoustic
+
+Acoustic is an independently developed project. If you enjoy using Acoustic, consider giving this repository a star. Your support helps the project grow!
+
+[![Star on GitHub](https://img.shields.io/badge/Star%20on-GitHub-181717?logo=github&style=for-the-badge)](https://github.com/Marrong234/acoustic-download)
 
 ---
 
