@@ -9,6 +9,22 @@
 
 Acoustic is a local-first audio processing application for Windows, designed to let you experience spatial audio effects while keeping your audio on your own computer.
 
+## Coming Soon — Acoustic Live for Chrome
+
+![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Pending%20Review-60E6C1?logo=googlechrome&labelColor=101E24)
+
+A simpler way to experience Acoustic is coming. Acoustic Live has been submitted to the Chrome Web Store and is currently pending review.
+
+- No desktop application installation required
+- No additional audio drivers required
+- Real-time spatial audio effects
+- Local audio processing with privacy in mind
+- Free to use
+
+Having trouble installing the Windows version? Stay tuned for Acoustic Live — an easier way to experience sound differently.
+
+The Chrome Web Store link will be available here once the extension is approved.
+
 ## Official website
 
 **[Visit Acoustic — Download & Getting Started](https://marrong234.github.io/acoustic-download/)**
